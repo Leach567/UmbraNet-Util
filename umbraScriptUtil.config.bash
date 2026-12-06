@@ -46,3 +46,24 @@ function PrintErr(){
 }
 export -f PrintErr
 #============================[ END Logging Functions ]======================================
+#============================[ Utility Functions ]======================================
+
+function ParseJson(){
+	export FILE=${1}
+	PrintDbg "File_Path: '${FILE}'; Root_Tag: '${ROOT_TAG}'"
+	output=`python3 -c 'import json,os; print(json.load(open(os.environ["FILE"])))'`
+	PrintDbg "Output: ${output}"
+	echo ${output}
+}
+export -f ParseJson
+
+function ParseJsonAt(){
+        export FILE=${1}
+        export ROOT_TAG=${2}
+        PrintDbg "File_Path: '${FILE}'; Root_Tag: '${ROOT_TAG}'"
+        output=`python3 -c 'import json,os; print(json.load(open(os.environ["FILE"]))[os.environ["ROOT_TAG"]])'`
+        PrintDbg "Output: ${output}"
+        echo ${output}
+}
+export -f ParseJson
+#============================[ END Utility Functions ]======================================
