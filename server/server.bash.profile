@@ -2,7 +2,7 @@
 . `dirname ${BASH_SOURCE[0]}`/../umbraFormatUtil.bash
 
 # Top-Level Repo Locations
-export UMBRA_REPO_ROOT="/home/umbra/repos"
+export UMBRA_REPO_ROOT="/repos"
 export UMBRA_BOOST_ROOT="${UMBRA_REPO_ROOT}/Umbra-Boost"
 export UMBRA_MODEL_ROOT="${UMBRA_REPO_ROOT}/UmbraNet-Models"
 export UMBRA_UTIL_ROOT="${UMBRA_REPO_ROOT}/UmbraNet-Util"
@@ -10,6 +10,9 @@ export UMBRA_PROJECT_ROOT="${UMBRA_REPO_ROOT}/UmbraNet-Projects"
 
 # Other dirs
 export UMBRA_DOCKER_ROOT="${UMBRA_UTIL_ROOT}/docker"
+export UMBRA_MEDIA_DRIVE="/mnt/MediaDrive0"
+export UMBRA_WORKSHOP_DRIVE="/mnt/WorkshopShare"
+export UMBRA_STRAWHAT_DRIVE="/mnt/Strawhat_Share"
 
 # Function to get the current Git branch
 parse_git_branch() {
