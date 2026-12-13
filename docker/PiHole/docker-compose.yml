@@ -5,6 +5,10 @@ services:
   pihole:
     container_name: pihole
     image: pihole/pihole:latest
+    shm_size: '256m'
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
     ports:
       # DNS Ports
       - "53:53/tcp"
