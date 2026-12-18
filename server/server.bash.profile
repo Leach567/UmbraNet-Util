@@ -14,3 +14,4 @@ export PS1="${MAGENTA}\u@\h${RESET} ${GREEN}\w${YELLOW}\$(parse_git_branch)${RES
 alias ..="cd ../"
 alias ...="cd ../../"
 alias ....="cd ../../../"
+alias update='sudo apt update && sudo apt upgrade -y'
