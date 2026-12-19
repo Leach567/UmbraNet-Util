@@ -1,0 +1,47 @@
+# colors
+# nano 5.4 color declarations:
+# red, green, blue, magenta, yellow, cyan, white, black, and normal
+# 256 color terminals may also allow:
+# pink, purple, mauve, lagoon, mint, lime, peach, orange, latte
+# bold and italic supported
+#set titlecolor lightwhite,yellow
+#set keycolor italic,white,blue
+#set functioncolor normal,normal
+#set numbercolor italic,white,magenta
+#set errorcolor lightwhite,red
+#set scrollercolor green,white
+#set selectedcolor black,white
+#set stripecolor black,white
+#set statuscolor black,white
+
+# nano 5.8 color declarations:
+# white, black, blue, green, red,  cyan,  yellow, magenta, and normal
+# The name of the foreground color may be prefixed with bright.
+# bold and italic not supported
+
+
+# Matches Makefile, makefile, GNUmakefile, and *.mk files
+syntax makefile "(/|^)([Mm]akefile|GNUmakefile)$|\.mk$"
+
+# Targets (lines ending with a colon)
+color brightcyan "^[^:=	]+:"
+
+# Variable assignments (=, :=, +=, ?=)
+color brightgreen "^[[:space:]]*[A-Za-z0-9_.-]+[[:space:]]*(\+|:|\?)?="
+
+# Variable expansions ($(VAR) or ${VAR}) and automatic variables ($@, $<, $^)
+color brightyellow "\$[\(\{][A-Za-z0-9_.-]+[\)\}]"
+color brightmagenta "\$[@%<\?\^\+\*]"
+
+# Comments
+color brightblue "(^|[[:space:]])#.*$"
+
+
+set titlecolor brightwhite,yellow
+set keycolor white,brightblue
+set functioncolor normal,normal
+set numbercolor white,magenta
+set errorcolor brightwhite,red
+set selectedcolor black,white
+set stripecolor black,white
+set statuscolor black,white
