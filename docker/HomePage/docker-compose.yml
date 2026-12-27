@@ -9,11 +9,11 @@ services:
       - "3000:3000"
     volumes:
       - ~/homepage_config:/app/config
-      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /var/run/docker.sock:/var/run/docker.sock
     env_file:
       - ./.env
     labels:
-      - homepage.group=Administration
+      - homepage.group=Umbra-Core
       - homepage.name=Umbra Labworks Dashboard
       - homepage.icon=homepage.png
       - homepage.href=http:\\home.umbra.com 

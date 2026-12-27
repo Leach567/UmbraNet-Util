@@ -16,7 +16,7 @@ services:
       - DOMAIN=http://vault.umbra.com:8081
       - SIGNUPS_ALLOWED=true  
     labels:
-      - homepage.group=Administration
+      - homepage.group=Umbra-Core
       - homepage.name=VaultWarden Password Manager
       - homepage.icon=vaultwarden.png
       - homepage.href=http://vault.umbra.com

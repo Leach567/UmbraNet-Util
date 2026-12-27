@@ -12,7 +12,7 @@ services:
     volumes:
       - ~/grafana:/var/lib/grafana
     labels:
-      - homepage.group=Administration
+      - homepage.group=Umbra-Core
       - homepage.name=Grafana Server Metrics
       - homepage.icon=grafana.png
       - homepage.href=http://metrics.umbra.com

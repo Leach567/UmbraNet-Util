@@ -13,7 +13,7 @@ services:
       - ~/npm/data:/data
       - ~/npm/letsencrypt:/etc/letsencrypt
     labels:
-      - homepage.group=Network
+      - homepage.group=Umbra-Core
       - homepage.name=Nginx Reverse Proxy Manager
       - homepage.icon=nginx-proxy-manager.png
       - homepage.href=http://proxy.umbra.com

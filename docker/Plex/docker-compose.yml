@@ -17,7 +17,7 @@ services:
     devices:
       - /dev/dri:/dev/dri                  # Optional: Enables Intel Hardware Transcoding
     labels:
-      - homepage.group=Entertainment
+      - homepage.group=Umbra-Core
       - homepage.name=Plex
       - homepage.icon=plex.png
       - homepage.href=http://plex.umbra.com #port: 32400

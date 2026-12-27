@@ -35,7 +35,7 @@ services:
  #   depends_on:
  #     - ollama
     labels:
-      - homepage.group=Development
+      - homepage.group=Umbra-Core
       - homepage.name=AI Web UI
       - homepage.icon=open-webui.png
       - homepage.href=http://ai.umbra.com

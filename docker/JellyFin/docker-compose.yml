@@ -16,7 +16,7 @@ services:
       - TZ=America/New_York # Set your timezone   
       - JELLYFIN_ROOT=~/jellyfin_data
     labels:
-      - homepage.group=Entertainment
+      - homepage.group=Umbra-Core
       - homepage.name=JellyFin Media Server
       - homepage.icon=jellyfin.png
       - homepage.href=http://movies.umbra.com
