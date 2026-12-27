@@ -38,13 +38,13 @@ function restart_umbra_service(){
 export -f restart_umbra_service
 
 SERVICE_INIT_ORDER=( 
-#"PiHole"
-#"Nginx"
+"PiHole"
+"Nginx"
 "Portainer"
 "Dozzle"
-"UptimeKuma"
+#"UptimeKuma"
 #"Grafana"
-#"HomePage"
+"HomePage"
 #"Trilium"
 #"JellyFin"
 #"Plex"

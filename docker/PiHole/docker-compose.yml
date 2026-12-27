@@ -35,7 +35,7 @@ services:
       # Required if you are using Pi-hole as your DHCP server, else not needed
       - NET_ADMIN
       # Required if you are using Pi-hole as your NTP client to be able to set the host's system time
-      - SYS_TIME
+      #- SYS_TIME
       # Optional, if Pi-hole should get some more processing time
       - SYS_NICE
     restart: unless-stopped
