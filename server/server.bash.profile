@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env -S bash
 . `dirname ${BASH_SOURCE[0]}`/../umbraFormatUtil.bash
 
 # Top-Level Repo Locations
@@ -25,3 +25,4 @@ export PS1="${MAGENTA}\u@\h${RESET} ${GREEN}\w${YELLOW}\$(parse_git_branch)${RES
 alias ..="cd ../"
 alias ...="cd ../../"
 alias ....="cd ../../../"
+alias update="sudo apt update && sudo apt upgrade -y"

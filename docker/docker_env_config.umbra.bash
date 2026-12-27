@@ -71,8 +71,6 @@ function restart_umbra_service(){
 export -f restart_umbra_service
 
 SERVICE_INIT_ORDER=( 
-#"PiHole"
-#"Nginx"
 "Portainer"
 "Dozzle"
 "UptimeKuma"

@@ -24,7 +24,7 @@ services:
       - /etc/timezone:/etc/timezone:ro
       - /etc/localtime:/etc/localtime:ro
     labels:
-      - homepage.group=Documentation
+      - homepage.group=Umbra-Blade
       - homepage.name=Trilium Notes Server
       - homepage.icon=trilium.png
       - homepage.href=http://notes.umbra.com

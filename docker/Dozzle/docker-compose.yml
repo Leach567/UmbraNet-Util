@@ -21,7 +21,7 @@ services:
       - DOZZLE_PASSWORD=_eventHorizon
     restart: unless-stopped
     labels:
-      - homepage.group=Administration
+      - homepage.group=Umbra-Blade
       - homepage.name=Dozzle Logs Server
       - homepage.icon=dozzle.png
       - homepage.href=http://logs.umbra.com
