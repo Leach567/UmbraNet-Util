@@ -14,4 +14,7 @@ services:
       - homepage.name=Portainer
       - homepage.icon=portainer.png
       - homepage.href=https://10.10.50.12:9443
-
+      - homepage.widgets[0].type=portainer
+      - homepage.widgets[0].url=https://10.10.50.12:9443
+      - homepage.widgets[0].env=3
+      - homepage.widgets[0].key=ptr_DVPyujGbKXbHZkAe3DOYUB66CfubAs1Kzx0bmGDgA8Y=

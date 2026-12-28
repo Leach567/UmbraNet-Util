@@ -18,4 +18,7 @@ services:
       - homepage.group=Umbra-Blade
       - homepage.name=Plex
       - homepage.icon=plex.png
-      - homepage.href=http://10.10.50.12:34200 #port: 32400
+      - homepage.href=http://10.10.50.12:32400 #port: 32400
+      - homepage.widgets[0].type=plex
+      - homepage.widgets[0].url=http://10.10.50.12:32400
+      - homepage.widgets[0].key=8yyNj1RuJgpsZbhFVxKp
