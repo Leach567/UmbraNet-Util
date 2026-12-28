@@ -42,16 +42,11 @@ SERVICE_INIT_ORDER=(
 "Nginx"
 "Portainer"
 "Dozzle"
-#"UptimeKuma"
+"UptimeKuma"
 #"Grafana"
 "HomePage"
-#"Trilium"
-#"JellyFin"
-#"Plex"
 "OpenWebUI"
 "Jupyter"
-#"VSCode"
-#"VaultWarden"
 )
 declare -a SERVICE_INIT_ORDER
 function start_umbra_services(){

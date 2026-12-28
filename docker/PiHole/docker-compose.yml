@@ -44,3 +44,7 @@ services:
       - homepage.name=PiHole
       - homepage.icon=pi-hole.png
       - homepage.href=http://dns.umbra.com/admin
+      - homepage.widgets[0].type=pihole
+      - homepage.widgets[0].url=http://10.10.50.3:8082
+      - homepage.widgets[0].version=6
+      - homepage.widgets[0].key=_eventHorizon

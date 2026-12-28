@@ -13,5 +13,5 @@ services:
         - homepage.group=Umbra-Core
         - homepage.name=Portainer
         - homepage.icon=portainer.png
-        - homepage.href=http://portainer.umbra.com
+        - homepage.href=https://10.10.50.3:9443
 

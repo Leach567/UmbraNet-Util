@@ -1,0 +1,10 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/docker/
+
+ umbra-blade-docker:
+   host: 10.10.50.12
+   port: 2375
+
+ local-docker:
+   socket: /var/run/docker.sock
