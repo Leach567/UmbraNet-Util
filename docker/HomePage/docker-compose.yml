@@ -15,7 +15,7 @@ services:
       PUID: 1001
       PGID: 0  
     labels:
-      - homepage.group=Administration
+      - homepage.group=Umbra-Blade
       - homepage.name=Umbra Labworks Dashboard
       - homepage.icon=homepage.png
       - homepage.href=http:\\home.umbra.com 

@@ -4,6 +4,7 @@ services:
     container_name: jellyfin
     user: "1001:0" # Replace with your host UID:GID if needed
     restart: unless-stopped
+    network_mode: "bridge"
     ports:
       - "8096:8096"
       - "7359:7359/udp"
@@ -20,4 +21,4 @@ services:
       - homepage.group=Umbra-Blade
       - homepage.name=JellyFin Media Server
       - homepage.icon=jellyfin.png
-      - homepage.href=http://movies.umbra.com
+      - homepage.href=http://10.10.50.12:8096

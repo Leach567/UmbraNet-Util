@@ -10,8 +10,8 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
       - ~/portainer_data:/data
     labels:
-        - homepage.group=Umbra-Blade
-        - homepage.name=Portainer
-        - homepage.icon=portainer.png
-        - homepage.href=http://portainer.umbra.com
+      - homepage.group=Umbra-Blade
+      - homepage.name=Portainer
+      - homepage.icon=portainer.png
+      - homepage.href=http://10.10.50.12:8000
 
