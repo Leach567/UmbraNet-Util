@@ -4,6 +4,7 @@ services:
     container_name: grafana
     user: "1001:0"
     restart: unless-stopped
+    network_mode: bridge
     ports:
       - "3002:3000"
     environment:

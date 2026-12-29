@@ -10,6 +10,7 @@ services:
     restart: unless-stopped
     env_file:
       - ./.env
+    network_mode: bridge
     ports:
       # By default, Trilium will be available at http://localhost:8080
       # It will also be accessible at http://<host-ip>:8080
@@ -28,3 +29,7 @@ services:
       - homepage.name=Trilium Notes Server
       - homepage.icon=trilium.png
       - homepage.href=http://notes.umbra.com
+      - homepage.widgets[0].type=trilium
+      - homepage.widgets[0].url=http://10.10.50.12:8080/
+      - homepage.widgets[0].etapi_token=$HOMEPAGE_VAR_TRILIUM_KEY
+

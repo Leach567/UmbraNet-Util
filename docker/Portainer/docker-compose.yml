@@ -3,6 +3,7 @@ services:
     image: portainer/portainer-ce:latest
     container_name: portainer
     restart: always
+    network_mode: bridge
     ports:
       - "9443:9443"
       - "8000:8000"

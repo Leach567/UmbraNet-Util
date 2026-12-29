@@ -3,7 +3,7 @@ services:
     container_name: plex
     image: plexinc/pms-docker:latest
     restart: unless-stopped
-    network_mode: host
+    network_mode: bridge
     env_file:
       - ./.env
     volumes:
