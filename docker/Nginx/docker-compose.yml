@@ -17,3 +17,7 @@ services:
       - homepage.name=Nginx Reverse Proxy Manager
       - homepage.icon=nginx-proxy-manager.png
       - homepage.href=http://proxy.umbra.com
+      - homepage.widgets[0].type=npm
+      - homepage.widgets[0].url=http://10.10.50.3:81
+      - homepage.widgets[0].username=homepage@gmail.com
+      - homepage.widgets[0].password=_@!1hpViewPass
