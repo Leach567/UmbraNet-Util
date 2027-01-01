@@ -16,3 +16,6 @@ services:
       - homepage.name=Uptime Kuma
       - homepage.icon=uptime-kuma.png
       - homepage.href=http://10.10.50.3:3001
+      - homepage.widgets[0].type=uptimekuma
+      - homepage.widgets[0].url=http://10.10.50.3:3001
+      - homepage.widgets[0].slug=heartbeat
