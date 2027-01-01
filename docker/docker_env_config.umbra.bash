@@ -73,7 +73,6 @@ export -f restart_umbra_service
 SERVICE_INIT_ORDER=( 
 "Portainer"
 "Dozzle"
-"UptimeKuma"
 #"Grafana"
 "HomePage"
 "Trilium"
