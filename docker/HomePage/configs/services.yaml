@@ -34,5 +34,13 @@
           allowFullscreen: false # optional, default: true
           loadingStrategy: eager # optional, default: eager
           allowScrolling: no # optional, default: yes
-  - WebMin:
-  - File_Manager:
+
+- HomeAssistant:
+  - Container_Latency:
+      href: http://10.10.50.4
+      ping: 10.10.50.4
+  - Home_Assistant:
+      widget:
+        type: homeassistant
+        url: http://10.10.50.4
+        key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJmMmUyZWEzYmE0OTk0YjQ4OTY5YTc5ZGNhZGY5ZTA0MCIsImlhdCI6MTc5ODkwNDA3OCwiZXhwIjoyMTE0MjY0MDc4fQ.Kqon7rkrFn2b2ldNXhfg4XP7KoGZca0c1Z67_V_agZw
