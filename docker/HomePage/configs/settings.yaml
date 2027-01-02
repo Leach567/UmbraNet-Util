@@ -1,0 +1,14 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/settings/
+
+providers:
+  openweathermap: openweathermapapikey
+  weatherapi: weatherapiapikey
+layout:
+  Umbra-Core:
+    style: column
+    columns: 2
+  Umbra-Blade:
+    style: column
+    columns: 2

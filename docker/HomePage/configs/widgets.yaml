@@ -7,8 +7,8 @@
     cpu: true
     memory: true
     cputemp: true
-    tempmin: 0 # optional, minimum cpu temp
-    tempmax: 100 # optional, maximum cpu temp
+    tempmin: 20 # optional, minimum cpu temp
+    tempmax: 200 # optional, maximum cpu temp
     uptime: true
     units: imperial # only used by cpu temp, options: 'imperial' or 'metric'
     refresh: 3000 # optional, in ms

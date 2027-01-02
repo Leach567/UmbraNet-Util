@@ -1,3 +1,38 @@
 ---
 # For configuration options and examples, please see:
 # https://gethomepage.dev/configs/services/
+
+- Sazed:
+  - Container_Latency:
+      href: http://10.10.50.6:8188/
+      ping: 10.10.50.6
+  - Ollama:
+  - ComfyUI:
+      widget:
+        type: iframe
+        name: Sazed::ComfyUI
+        src: http://10.10.50.6:8188/
+        classes: h-60 sm:h-60 md:h-60 lg:h-60 xl:h-60 2xl:h-72 # optional, use tailwind height classes, see https://tailwindcss.com/docs/height
+        referrerPolicy: same-origin # optional, no default
+        allowPolicy: autoplay; fullscreen; gamepad # optional, no default
+        allowFullscreen: false # optional, default: true
+        loadingStrategy: eager # optional, default: eager
+        allowScrolling: no # optional, default: yes
+
+- StrawHat:
+  - Container_Latency:
+      href: http://strawhat.umbra.com
+      ping: 10.10.50.5
+  - Torrent_Server:
+      widget:
+          type: iframe
+          name: StrawHat::TorrentConsole
+          src: http://10.10.50.5
+          classes: h-60 sm:h-60 md:h-60 lg:h-60 xl:h-60 2xl:h-72 # optional, use tailwind height classes, see https://tailwindcss.com/docs/height
+          referrerPolicy: same-origin # optional, no default
+          allowPolicy: autoplay; fullscreen; gamepad # optional, no default
+          allowFullscreen: false # optional, default: true
+          loadingStrategy: eager # optional, default: eager
+          allowScrolling: no # optional, default: yes
+  - WebMin:
+  - File_Manager:
